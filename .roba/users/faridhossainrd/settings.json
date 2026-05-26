@@ -1,0 +1,6 @@
+{
+  "model": "openai/gpt-oss-120b:free",
+  "superAgentModel": "anthropic/claude-sonnet-4.6",
+  "projectRoot": "/home/robacrh/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-20260526-123951-1779777605",
+  "superAgentEnabled": false
+}
